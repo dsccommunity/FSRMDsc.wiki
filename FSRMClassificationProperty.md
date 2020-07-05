@@ -1,16 +1,16 @@
-﻿# FSRMClassificationProperty
+# FSRMClassificationProperty
 
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
-| **Name** | Key | String | The name of the FSRM Classification Property. ||
-| **Type** | Required | String | The type of the FSRM Classification Property. |OrderedList, MultiChoice, SingleChoice, String, MultiString, Integer, YesNo, DateTime|
-| **DisplayName** | Write | String | The display name for the FSRM Classification Property. ||
-| **Description** | Write | String | The description for the FSRM Classification Property. ||
-| **Ensure** | Write | String | Specifies whether the FSRM Classification Property should exist. |Present, Absent|
-| **PossibleValue** | Write | String[] | An array of possible values that this FSRM Classification Property can take on. ||
-| **Parameters** | Write | String[] | An array of parameters in the format <name>=<value> that can be used by the File Classification Infrastructure. ||
+| **Name** | Key | String | The name of the FSRM Classification Property. | |
+| **Type** | Required | String | The type of the FSRM Classification Property. | OrderedList, MultiChoice, SingleChoice, String, MultiString, Integer, YesNo, DateTime |
+| **DisplayName** | Write | String | The display name for the FSRM Classification Property. | |
+| **Description** | Write | String | The description for the FSRM Classification Property. | |
+| **Ensure** | Write | String | Specifies whether the FSRM Classification Property should exist. | Present, Absent |
+| **PossibleValue** | Write | StringArray[] | An array of possible values that this FSRM Classification Property can take on. | |
+| **Parameters** | Write | StringArray[] | An array of parameters in the format <name>=<value> that can be used by the File Classification Infrastructure. | |
 
 ## Description
 
@@ -23,19 +23,12 @@ in File Server Resource Manager.
 
 This configuration will create a FSRM Single Choice Classification Property called Privacy.
 
-````powershell
-Configuration Example
+```powershell
+Configuration FSRMClassificationProperty_SingleChoice_Config
 {
-    param
-    (
-        [Parameter()]
-        [System.String[]]
-        $NodeName = 'localhost'
-    )
-
     Import-DscResource -Module FSRMDsc
 
-    Node $NodeName
+    Node localhost
     {
         FSRMClassificationProperty PrivacyClasificationProperty
         {
@@ -48,25 +41,18 @@ Configuration Example
         } # End of FSRMClassificationProperty Resource
     } # End of Node
 } # End of Configuration
-````
+```
 
 ### Example 2
 
 This configuration will create a FSRM Yes/No Classification Property called Confidential.
 
-````powershell
-Configuration Example
+```powershell
+Configuration FSRMClassificationProperty_YesNo_Config
 {
-    param
-    (
-        [Parameter()]
-        [System.String[]]
-        $NodeName = 'localhost'
-    )
-
     Import-DscResource -Module FSRMDsc
 
-    Node $NodeName
+    Node localhost
     {
         FSRMClassificationProperty ConfidentialFiles
         {
@@ -77,5 +63,5 @@ Configuration Example
         } # End of FSRMClassificationProperty Resource
     } # End of Node
 } # End of Configuration
-````
+```
 

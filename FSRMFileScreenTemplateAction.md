@@ -1,26 +1,26 @@
-﻿# FSRMFileScreenTemplateAction
+# FSRMFileScreenTemplateAction
 
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
-| **Name** | Key | string | The name of the FSRM File Screen Template that this Action is attached to. ||
-| **Type** | Key | string | The type of FSRM Action. |Email, Event, Command, Report|
-| **Ensure** | Write | String | Specifies whether the FSRM Action should exist. |Present, Absent|
-| **Subject** | Write | string | The subject of the e-mail sent. Required when Type is Email. ||
-| **Body** | Write | string | The body text of the e-mail or event. Required when Type is Email or Event. ||
-| **MailTo** | Write | string | The mail to of the e-mail sent. Required when Type is Email. ||
-| **MailCC** | Write | string | The mail CC of the e-mail sent. Required when Type is Email. ||
-| **MailBCC** | Write | string | The mail BCC of the e-mail sent. Required when Type is Email. ||
-| **EventType** | Write | string | The type of event created. Required when Type is Event. |None, Information, Warning, Error|
-| **Command** | Write | string | The Command to execute. Required when Type is Command. ||
-| **CommandParameters** | Write | string | The Command Parameters. Required when Type is Command. ||
-| **KillTimeOut** | Write | sint32 | Int containing kill timeout of the command. Required when Type is Command. ||
-| **RunLimitInterval** | Write | sint32 | Int containing the run limit interval of the command. Required when Type is Command. ||
-| **SecurityLevel** | Write | string | The security level the command runs under. Required when Type is Command. |None, LocalService, NetworkService, LocalSystem|
-| **ShouldLogError** | Write | boolean | Boolean specifying if command errors should be logged. Required when Type is Command. ||
-| **WorkingDirectory** | Write | string | The working directory of the command. Required when Type is Command. ||
-| **ReportTypes** | Write | string[] | Array of Reports to create. Required when Type is Report. ||
+| **Name** | Key | String | The name of the FSRM File Screen Template that this Action is attached to. | |
+| **Type** | Key | String | The type of FSRM Action. | Email, Event, Command, Report |
+| **Ensure** | Write | String | Specifies whether the FSRM Action should exist. | Present, Absent |
+| **Subject** | Write | String | The subject of the e-mail sent. Required when Type is Email. | |
+| **Body** | Write | String | The body text of the e-mail or event. Required when Type is Email or Event. | |
+| **MailTo** | Write | String | The mail to of the e-mail sent. Required when Type is Email. | |
+| **MailCC** | Write | String | The mail CC of the e-mail sent. Required when Type is Email. | |
+| **MailBCC** | Write | String | The mail BCC of the e-mail sent. Required when Type is Email. | |
+| **EventType** | Write | String | The type of event created. Required when Type is Event. | None, Information, Warning, Error |
+| **Command** | Write | String | The Command to execute. Required when Type is Command. | |
+| **CommandParameters** | Write | String | The Command Parameters. Required when Type is Command. | |
+| **KillTimeOut** | Write | SInt32 | Int containing kill timeout of the command. Required when Type is Command. | |
+| **RunLimitInterval** | Write | SInt32 | Int containing the run limit interval of the command. Required when Type is Command. | |
+| **SecurityLevel** | Write | String | The security level the command runs under. Required when Type is Command. | None, LocalService, NetworkService, LocalSystem |
+| **ShouldLogError** | Write | Boolean | Boolean specifying if command errors should be logged. Required when Type is Command. | |
+| **WorkingDirectory** | Write | String | The working directory of the command. Required when Type is Command. | |
+| **ReportTypes** | Write | StringArray[] | Array of Reports to create. Required when Type is Report. | |
 
 ## Description
 
@@ -34,19 +34,12 @@ Templates in File Server Resource Manager.
 This configuration will create an Active FSRM File Screen Template called 'Block Some Files',
 with three include groups. An e-mail and event action is bound to the File Screen Template.
 
-````powershell
-Configuration Example
+```powershell
+Configuration FSRMFileScreenTemplateAction_Config
 {
-    param
-    (
-        [Parameter()]
-        [System.String[]]
-        $NodeName = 'localhost'
-    )
-
     Import-DscResource -Module FSRMDsc
 
-    Node $NodeName
+    Node localhost
     {
         FSRMFileScreenTemplate FileScreenSomeFiles
         {
@@ -81,5 +74,5 @@ Configuration Example
         } # End of FSRMFileScreenTemplateAction Resource
     } # End of Node
 } # End of Configuration
-````
+```
 

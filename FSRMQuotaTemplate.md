@@ -1,15 +1,15 @@
-﻿# FSRMQuotaTemplate
+# FSRMQuotaTemplate
 
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
-| **Name** | Key | String | The unique name for this FSRM Quota Template. ||
-| **Description** | Write | String | An optional description for this FSRM Quota Template. ||
-| **Ensure** | Write | String | Specifies whether the FSRM Quota Template should exist. |Present, Absent|
-| **Size** | Write | Sint64 | The size in bytes of this FSRM Quota Template limit. ||
-| **SoftLimit** | Write | Boolean | Controls whether this FSRM Quota Template has a hard or soft limit. ||
-| **ThresholdPercentages** | Write | Uint32[] | An array of threshold percentages in this FSRM Quota Template. ||
+| **Name** | Key | String | The unique name for this FSRM Quota Template. | |
+| **Description** | Write | String | An optional description for this FSRM Quota Template. | |
+| **Ensure** | Write | String | Specifies whether the FSRM Quota Template should exist. | Present, Absent |
+| **Size** | Write | SInt64 | The size in bytes of this FSRM Quota Template limit. | |
+| **SoftLimit** | Write | Boolean | Controls whether this FSRM Quota Template has a hard or soft limit. | |
+| **ThresholdPercentages** | Write | UInt32Array[] | An array of threshold percentages in this FSRM Quota Template. | |
 
 ## Description
 
@@ -24,19 +24,12 @@ This configuration will create a FSRM Quota Template called '5 GB Hard Limit', w
 Hard Limit of 5GB and threshold percentages of 85 and 100. An e-mail action is bound
 to each threshold. An event action is also bound to the 85 percent threshold.
 
-````powershell
-Configuration Example
+```powershell
+Configuration FSRMQuotaTemplate_Config
 {
-    param
-    (
-        [Parameter()]
-        [System.String[]]
-        $NodeName = 'localhost'
-    )
-
     Import-DscResource -Module FSRMDsc
 
-    Node $NodeName
+    Node localhost
     {
         FSRMQuotaTemplate HardLimit5GB
         {
@@ -44,7 +37,7 @@ Configuration Example
             Description          = '5 GB Hard Limit'
             Ensure               = 'Present'
             Size                 = 5GB
-            SoftLimit            = $False
+            SoftLimit            = $false
             ThresholdPercentages = @( 85, 100 )
         } # End of FSRMQuotaTemplate Resource
 
@@ -88,5 +81,5 @@ Configuration Example
         } # End of FSRMQuotaTemplateAction Resource
     } # End of Node
 } # End of Configuration
-````
+```
 

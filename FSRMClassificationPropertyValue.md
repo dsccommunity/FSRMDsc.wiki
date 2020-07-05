@@ -1,14 +1,14 @@
-﻿# FSRMClassificationPropertyValue
+# FSRMClassificationPropertyValue
 
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
-| **Name** | Key | string | The FSRM Classification Property value Name. ||
-| **PropertyName** | Key | string | The name of the FSRM Classification Property the value applies to. ||
-| **Ensure** | Write | String | Specifies whether the FSRM Classification Property value should exist. |Present, Absent|
-| **Description** | Write | string | The description of the FSRM Classification Property value. ||
-| **DisplayName** | Read | string | The FSRM Classification Property value Display Name. ||
+| **Name** | Key | String | The FSRM Classification Property value Name. | |
+| **PropertyName** | Key | String | The name of the FSRM Classification Property the value applies to. | |
+| **Ensure** | Write | String | Specifies whether the FSRM Classification Property value should exist. | Present, Absent |
+| **Description** | Write | String | The description of the FSRM Classification Property value. | |
+| **DisplayName** | Read | String | The FSRM Classification Property value Display Name. | |
 
 ## Description
 
@@ -24,19 +24,12 @@ be set.
 This configuration will create a FSRM Classification Property Value called 'Public' assigned to
 the Classification Property called 'Privacy'.
 
-````powershell
-Configuration Example
+```powershell
+Configuration FSRMClassificationPropertyValue_Config
 {
-    param
-    (
-        [Parameter()]
-        [System.String[]]
-        $NodeName = 'localhost'
-    )
-
     Import-DscResource -Module FSRMDsc
 
-    Node $NodeName
+    Node localhost
     {
         FSRMClassificationPropertyValue PublicClasificationPropertyValue
         {
@@ -47,5 +40,5 @@ Configuration Example
         } # End of FSRMClassificationPropertyValue Resource
     } # End of Node
 } # End of Configuration
-````
+```
 

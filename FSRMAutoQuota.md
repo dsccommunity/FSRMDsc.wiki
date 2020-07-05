@@ -1,13 +1,13 @@
-﻿# FSRMAutoQuota
+# FSRMAutoQuota
 
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
-| **Path** | Key | String | The path this FSRM Quota applies to. ||
-| **Ensure** | Write | String | Specifies whether the FSRM Quota should exist. |Present, Absent|
-| **Disabled** | Write | Boolean | Disables the FSRM Quota applied to this path. ||
-| **Template** | Write | String | The name of the FSRM Quota Template to apply to this path. ||
+| **Path** | Key | String | The path this FSRM Quota applies to. | |
+| **Ensure** | Write | String | Specifies whether the FSRM Quota should exist. | Present, Absent |
+| **Disabled** | Write | Boolean | Disables the FSRM Quota applied to this path. | |
+| **Template** | Write | String | The name of the FSRM Quota Template to apply to this path. | |
 
 ## Description
 
@@ -20,19 +20,12 @@ This resource is used to configure Auto Quotas in File Server Resource Manager.
 This configuration will assign an FSRM Auto Quota to the path 'd:\users' using the
 template '5 GB Limit'.
 
-````powershell
-Configuration Example
+```powershell
+Configuration FSRMAutoQuota_Config
 {
-    param
-    (
-        [Parameter()]
-        [System.String[]]
-        $NodeName = 'localhost'
-    )
-
     Import-DscResource -Module FSRMDsc
 
-    Node $NodeName
+    Node localhost
     {
         FSRMAutoQuota DUsers
         {
@@ -43,5 +36,5 @@ Configuration Example
         } # End of FSRMAutoQuota Resource
     } # End of Node
 } # End of Configuration
-````
+```
 

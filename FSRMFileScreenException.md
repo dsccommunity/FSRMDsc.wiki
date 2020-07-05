@@ -1,13 +1,13 @@
-﻿# FSRMFileScreenException
+# FSRMFileScreenException
 
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
-| **Path** | Key | String | The path this FSRM File Screen applies to. ||
-| **Description** | Write | String | An optional description for this FSRM File Screen. ||
-| **Ensure** | Write | String | Specifies whether the FSRM File Screen should exist. |Present, Absent|
-| **IncludeGroup** | Write | String[] | An array of File Groups to include in this File Screen. ||
+| **Path** | Key | String | The path this FSRM File Screen applies to. | |
+| **Description** | Write | String | An optional description for this FSRM File Screen. | |
+| **Ensure** | Write | String | Specifies whether the FSRM File Screen should exist. | Present, Absent |
+| **IncludeGroup** | Write | StringArray[] | An array of File Groups to include in this File Screen. | |
 
 ## Description
 
@@ -21,19 +21,12 @@ Server Resource Manager.
 This configuration add a File Screen Exception that Includes 'E-mail Files' to
 the path 'D:\Users'.
 
-````powershell
-Configuration Example
+```powershell
+Configuration FSRMFileScreenException_Config
 {
-    param
-    (
-        [Parameter()]
-        [System.String[]]
-        $NodeName = 'localhost'
-    )
-
     Import-DscResource -Module FSRMDsc
 
-    Node $NodeName
+    Node localhost
     {
         FSRMFileScreenException DUsersFileScreenException
         {
@@ -44,5 +37,5 @@ Configuration Example
         } # End of FSRMFileScreenException Resource
     } # End of Node
 } # End of Configuration
-````
+```
 

@@ -1,14 +1,14 @@
-﻿# FSRMFileScreenTemplate
+# FSRMFileScreenTemplate
 
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
-| **Name** | Key | String | The unique name for this FSRM File Screen Template. ||
-| **Description** | Write | String | An optional description for this FSRM File Screen Template. ||
-| **Ensure** | Write | String | Specifies whether the FSRM File Screen Template should exist. |Present, Absent|
-| **Active** | Write | Boolean | Boolean setting that controls if server should fail any I/O operations if the File Screen is violated. ||
-| **IncludeGroup** | Write | String[] | An array of File Groups to include in this File Screen. ||
+| **Name** | Key | String | The unique name for this FSRM File Screen Template. | |
+| **Description** | Write | String | An optional description for this FSRM File Screen Template. | |
+| **Ensure** | Write | String | Specifies whether the FSRM File Screen Template should exist. | Present, Absent |
+| **Active** | Write | Boolean | Boolean setting that controls if server should fail any I/O operations if the File Screen is violated. | |
+| **IncludeGroup** | Write | StringArray[] | An array of File Groups to include in this File Screen. | |
 
 ## Description
 
@@ -22,19 +22,12 @@ Resource Manager.
 This configuration will create an Active FSRM File Screen Template called 'Block Some Files',
 with three include groups. An e-mail and event action is bound to the File Screen Template.
 
-````powershell
-Configuration Example
+```powershell
+Configuration FSRMFileScreenTemplate_Config
 {
-    param
-    (
-        [Parameter()]
-        [System.String[]]
-        $NodeName = 'localhost'
-    )
-
     Import-DscResource -Module FSRMDsc
 
-    Node $NodeName
+    Node localhost
     {
         FSRMFileScreenTemplate FileScreenSomeFiles
         {
@@ -69,5 +62,5 @@ Configuration Example
         } # End of FSRMFileScreenTemplateAction Resource
     } # End of Node
 } # End of Configuration
-````
+```
 

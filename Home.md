@@ -1,6 +1,6 @@
 # Welcome to the FSRMDsc wiki
 
-<sup>*FSRMDsc v2.5.1-preview0001*</sup>
+<sup>*FSRMDsc v2.5.1-preview0002*</sup>
 
 Here you will find all the information you need to make use of the FSRMDsc
 DSC resources, including details of the resources that are available, current
@@ -32,4 +32,4 @@ Get-DscResource -Module FSRMDsc
 
 ## Change Log
 
-A full list of changes in each version can be found in the [change log](https://github.com/dsccommunity/FSRMDsc/blob/master/CHANGELOG.md).
+A full list of changes in each version can be found in the [change log](https://github.com/dsccommunity/FSRMDsc/blob/main/CHANGELOG.md).

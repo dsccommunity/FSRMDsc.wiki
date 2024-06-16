@@ -13,8 +13,8 @@
 | **ScheduleWeekly** | Write | StringArray[] | An array of named days of the week the FSRM Classification should run on. | |
 | **ScheduleRunDuration** | Write | SInt32 | The maximum number of hours the FSRM Classification can run for. Setting this to -1 will disable this. | |
 | **ScheduleTime** | Write | String | A string containing the time of day the FSRM Classification should run at. | |
-| **LastError** | Read | String |  | |
-| **Status** | Read | String |  | |
+| **LastError** | Read | String | | |
+| **Status** | Read | String | | |
 
 ## Description
 

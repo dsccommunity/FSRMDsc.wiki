@@ -5,7 +5,7 @@
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
 | **Path** | Key | String | The path this FSRM Quota applies to. | |
-| **Ensure** | Write | String | Specifies whether the FSRM Quota should exist. | Present, Absent |
+| **Ensure** | Write | String | Specifies whether the FSRM Quota should exist. | `Present`, `Absent` |
 | **Disabled** | Write | Boolean | Disables the FSRM Quota applied to this path. | |
 | **Template** | Write | String | The name of the FSRM Quota Template to apply to this path. | |
 

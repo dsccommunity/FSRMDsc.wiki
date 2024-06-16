@@ -4,7 +4,7 @@
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
-| **IsSingleInstance** | Key | String | Specifies the resource is a single instance, the value must be 'Yes'. | Yes |
+| **IsSingleInstance** | Key | String | Specifies the resource is a single instance, the value must be 'Yes'. | `Yes` |
 | **SmtpServer** | Write | String | Specifies the fully qualified domain name (FQDN) or IP address of the SMTP server that FSRM uses to send email. | |
 | **AdminEmailAddress** | Write | String | Specifies a semicolon-separated list of email addresses for the recipients of any email that the server sends to the administrator. | |
 | **FromEmailAddress** | Write | String | Specifies the default email address from which FSRM sends email messages. | |

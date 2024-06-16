@@ -5,19 +5,19 @@
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
 | **Path** | Key | String | The path of the FSRM File Screen the action applies to. | |
-| **Type** | Key | String | The type of FSRM Action. | Email, Event, Command, Report |
-| **Ensure** | Write | String | Specifies whether the FSRM Action should exist. | Present, Absent |
+| **Type** | Key | String | The type of FSRM Action. | `Email`, `Event`, `Command`, `Report` |
+| **Ensure** | Write | String | Specifies whether the FSRM Action should exist. | `Present`, `Absent` |
 | **Subject** | Write | String | The subject of the e-mail sent. Required when Type is Email. | |
 | **Body** | Write | String | The body text of the e-mail or event. Required when Type is Email or Event. | |
 | **MailTo** | Write | String | The mail to of the e-mail sent. Required when Type is Email. | |
 | **MailCC** | Write | String | The mail CC of the e-mail sent. Required when Type is Email. | |
 | **MailBCC** | Write | String | The mail BCC of the e-mail sent. Required when Type is Email. | |
-| **EventType** | Write | String | The type of event created. Required when Type is Event. | None, Information, Warning, Error |
+| **EventType** | Write | String | The type of event created. Required when Type is Event. | `None`, `Information`, `Warning`, `Error` |
 | **Command** | Write | String | The Command to execute. Required when Type is Command. | |
 | **CommandParameters** | Write | String | The Command Parameters. Required when Type is Command. | |
 | **KillTimeOut** | Write | SInt32 | Int containing kill timeout of the command. Required when Type is Command. | |
 | **RunLimitInterval** | Write | SInt32 | Int containing the run limit interval of the command. Required when Type is Command. | |
-| **SecurityLevel** | Write | String | The security level the command runs under. Required when Type is Command. | None, LocalService, NetworkService, LocalSystem |
+| **SecurityLevel** | Write | String | The security level the command runs under. Required when Type is Command. | `None`, `LocalService`, `NetworkService`, `LocalSystem` |
 | **ShouldLogError** | Write | Boolean | The working directory of the command. Required when Type is Command. | |
 | **WorkingDirectory** | Write | String | The type of event created. Required when Type is Event. | |
 | **ReportTypes** | Write | StringArray[] | Array of Reports to create. Required when Type is Report. | |

@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | **Path** | Key | String | The path this FSRM Quota applies to. | |
 | **Description** | Write | String | An optional description for this FSRM Quota. | |
-| **Ensure** | Write | String | Specifies whether the FSRM Quota should exist. | Present, Absent |
+| **Ensure** | Write | String | Specifies whether the FSRM Quota should exist. | `Present`, `Absent` |
 | **Size** | Write | SInt64 | The size in bytes of this FSRM Quota limit. | |
 | **SoftLimit** | Write | Boolean | Controls whether this FSRM Quota has a hard or soft limit. | |
 | **ThresholdPercentages** | Write | UInt32Array[] | An array of threshold percentages in this FSRM Quota. | |

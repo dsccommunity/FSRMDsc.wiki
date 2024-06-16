@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | **Name** | Key | String | The name of the FSRM File Group. | |
 | **Description** | Write | String | The description for the FSRM File Group. | |
-| **Ensure** | Write | String | Specifies whether the FSRM File Group should exist. | Present, Absent |
+| **Ensure** | Write | String | Specifies whether the FSRM File Group should exist. | `Present`, `Absent` |
 | **IncludePattern** | Write | StringArray[] | An array of file patterns to include in this FSRM File Group. | |
 | **ExcludePattern** | Write | StringArray[] | An array of file patterns to exclude in this FSRM File Group. | |
 

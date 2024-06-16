@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | **Name** | Key | String | The unique name for this FSRM File Screen Template. | |
 | **Description** | Write | String | An optional description for this FSRM File Screen Template. | |
-| **Ensure** | Write | String | Specifies whether the FSRM File Screen Template should exist. | Present, Absent |
+| **Ensure** | Write | String | Specifies whether the FSRM File Screen Template should exist. | `Present`, `Absent` |
 | **Active** | Write | Boolean | Boolean setting that controls if server should fail any I/O operations if the File Screen is violated. | |
 | **IncludeGroup** | Write | StringArray[] | An array of File Groups to include in this File Screen. | |
 

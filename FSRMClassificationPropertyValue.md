@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | **Name** | Key | String | The FSRM Classification Property value Name. | |
 | **PropertyName** | Key | String | The name of the FSRM Classification Property the value applies to. | |
-| **Ensure** | Write | String | Specifies whether the FSRM Classification Property value should exist. | Present, Absent |
+| **Ensure** | Write | String | Specifies whether the FSRM Classification Property value should exist. | `Present`, `Absent` |
 | **Description** | Write | String | The description of the FSRM Classification Property value. | |
 | **DisplayName** | Read | String | The FSRM Classification Property value Display Name. | |
 

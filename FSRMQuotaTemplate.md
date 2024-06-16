@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | **Name** | Key | String | The unique name for this FSRM Quota Template. | |
 | **Description** | Write | String | An optional description for this FSRM Quota Template. | |
-| **Ensure** | Write | String | Specifies whether the FSRM Quota Template should exist. | Present, Absent |
+| **Ensure** | Write | String | Specifies whether the FSRM Quota Template should exist. | `Present`, `Absent` |
 | **Size** | Write | SInt64 | The size in bytes of this FSRM Quota Template limit. | |
 | **SoftLimit** | Write | Boolean | Controls whether this FSRM Quota Template has a hard or soft limit. | |
 | **ThresholdPercentages** | Write | UInt32Array[] | An array of threshold percentages in this FSRM Quota Template. | |

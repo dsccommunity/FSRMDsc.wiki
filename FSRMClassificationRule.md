@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | **Name** | Key | String | The name of the FSRM Classification Rule. | |
 | **Description** | Write | String | The description for the FSRM Classification Rule. | |
-| **Ensure** | Write | String | Specifies whether the FSRM Classification Rule should exist. | Present, Absent |
+| **Ensure** | Write | String | Specifies whether the FSRM Classification Rule should exist. | `Present`, `Absent` |
 | **Property** | Write | String | Specifies the name of a classification property definition to set. | |
 | **PropertyValue** | Write | String | Specifies the property value that the rule will assign. | |
 | **ClassificationMechanism** | Write | String | Specifies the name of a valid classification mechanism available on the server for assigning the property value. | |
@@ -17,7 +17,7 @@
 | **Flags** | Write | StringArray[] | An array of flags that defines the possible states of the rule. | |
 | **Parameters** | Write | StringArray[] | An array of parameters in the format <name>=<value> that can be used by the File Classification Infrastructure. | |
 | **Namespace** | Write | StringArray[] | An array of namespaces where the rule is applied. | |
-| **ReevaluateProperty** | Write | String | Specifies the evaluation policy of the rule. | Never, Overwrite, Aggregate |
+| **ReevaluateProperty** | Write | String | Specifies the evaluation policy of the rule. | `Never`, `Overwrite`, `Aggregate` |
 
 ## Description
 

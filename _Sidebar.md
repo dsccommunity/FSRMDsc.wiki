@@ -1,5 +1,7 @@
-# FSRMDsc Module
- 
+﻿[Home](Home)
+
+### General
+
 - [FSRMAutoQuota](FSRMAutoQuota)
 - [FSRMClassification](FSRMClassification)
 - [FSRMClassificationProperty](FSRMClassificationProperty)
@@ -16,5 +18,3 @@
 - [FSRMQuotaTemplate](FSRMQuotaTemplate)
 - [FSRMQuotaTemplateAction](FSRMQuotaTemplateAction)
 - [FSRMSettings](FSRMSettings)
-- [Home](Home)
-- [Running-Gulp-based-tests](Running-Gulp-based-tests)
